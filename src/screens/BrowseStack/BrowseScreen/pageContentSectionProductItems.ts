@@ -1,0 +1,86 @@
+export const pageContentSectionProductItems = [
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Fast Food',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Fruit & Veg',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Drinks',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Eggs & Dairy',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Sweet Tooth',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Meat & Fish',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Frozen',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Sauces & Spreads',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Cupboard',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Cleaning Essentials',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Personal Care',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Beauty & Cosmetics',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Medicine',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+  {
+    image: require('@assets/images/categories/fast-food.png'),
+    title: 'Electronics',
+    link: '',
+    content: {type: 'product', id: ''},
+  },
+];
